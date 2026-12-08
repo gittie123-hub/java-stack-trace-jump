@@ -4,6 +4,8 @@ This is the README for your extension "java-stack-trace-jump". After writing up 
 
 ## Demo
 
+![VS Code jumps to the payments CustomerService at line 16](./demo.gif)
+
 Java Stack Trace Jump opens the source file and line from a Java stack trace frame. When multiple files share a name, it checks their Java package declarations to find the right one.
 
 1. Run **Java Stack Trace Jump: Go to Frame** from the VS Code Command Palette.
@@ -14,3 +16,5 @@ Java Stack Trace Jump opens the source file and line from a Java stack trace fra
    ```
 
 The demo workspace contains two files named `CustomerService.java`. VS Code opens `payments/CustomerService.java` at line 10 because it declares `com.example.payments`. If multiple files remain possible, the extension asks you to choose.
+
+
